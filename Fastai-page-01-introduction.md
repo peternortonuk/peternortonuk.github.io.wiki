@@ -26,7 +26,7 @@ Define the Transforms that we need. There are two kinds:
 **training set**: the remaining 80% is used for training
   
 ### Metrics  
-**error_rate** = percentage of images in the validation set are being classified incorrectly.  
+**error_rate** = percentage of images in the validation set that are classified incorrectly.  
 **accuracy** = (1.0 - error_rate)  
 **loss** is a "measure of performance" that the training system can use to update weights automatically
   
@@ -39,4 +39,4 @@ Using a pretrained model for a task different to what it was originally trained 
 #  
 **Fine-tuning**: A transfer learning technique where the parameters of a pretrained model are updated by training for additional epochs using a different task to that used for pretraining.
 
-##What Our Image Recognizer Learned
+## What Our Image Recognizer Learned
