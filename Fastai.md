@@ -1,7 +1,7 @@
 # Course
 [[https://course.fast.ai/]]  
 ### Notebook servers
-Includes an introduction to Google's Colaboratory [[https://course.fast.ai/start_colab]]  
+Includes an introduction to Google's **Colaboratory** [[https://course.fast.ai/start_colab]]  
 Each workbook should start with this to set up the environment  
 `!pip install -Uqq fastbook`  
 `import fastbook`  
