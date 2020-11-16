@@ -6,6 +6,7 @@ Each workbook should start with this to set up the environment
 `!pip install -Uqq fastbook`  
 `import fastbook`  
 `fastbook.setup_book()`  
+  
 There are lots of **examples** including ML notebooks (unrelated to this course)  
 [[https://colab.research.google.com/notebooks/intro.ipynb]]
 ### Lessons  
