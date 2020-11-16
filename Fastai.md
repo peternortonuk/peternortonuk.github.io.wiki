@@ -2,7 +2,7 @@
 [[https://course.fast.ai/]]
   
 # Libraries
-[[https://www.fast.ai/]]
+[[https://www.fast.ai/]]  
 [[https://pytorch.org/]]
 
 # Documentation
