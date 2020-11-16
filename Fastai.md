@@ -4,6 +4,10 @@
 Includes an introduction to Google's Colaboratory [[https://course.fast.ai/start_colab]]  
 ### Lessons  
 Eight video lessons  
+### Book
+[[https://github.com/fastai/fastbook]]
+### Code
+[[https://github.com/fastai/fastai]]
 #   
 # Libraries
 [[https://www.fast.ai/]]  
@@ -12,7 +16,6 @@ Eight video lessons
 # Documentation
 [[https://docs.fast.ai/]]
   
-The documentation includes tutorials
-### Tutorials
+The documentation includes tutorials eg  
 [[https://docs.fast.ai/tutorial.html]]  
 # 
