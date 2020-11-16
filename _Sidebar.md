@@ -3,10 +3,9 @@
     <ul>
       <li>Fast.ai
       <ul>
-        <li>
-          [Introduction](https://github.com/peternortonuk/peternortonuk.github.io/wiki/Fastai-page-01-introduction)
+        <li><a href="https://github.com/peternortonuk/peternortonuk.github.io/wiki/Fastai-page-01-introduction">https://github.com/peternortonuk/peternortonuk.github.io/wiki/Fastai-page-01-introduction</a>
         </li>
-        <li>Sub-page two</li>
+        <li></li>
       </ul>
 </li>
 </ul>
