@@ -7,4 +7,4 @@
     <a href="https://github.com/peternortonuk/peternortonuk.github.io/wiki/Fastai-page-02-production">Production</a>
   </li>
 <h1>General tech stuff</h1>
-<h3>Kibana</h3>
+<h3><a href="https://github.com/peternortonuk/peternortonuk.github.io/wiki/Kibana">Kibana</a></h3>
