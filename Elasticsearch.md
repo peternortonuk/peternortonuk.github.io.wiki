@@ -14,6 +14,3 @@ based on JSON to define queries like an AST (Abstract Syntax Tree) of queries, c
 "How well does this document match this query clause?" The query clause calculates a relevance score  
 [[https://www.elastic.co/guide/en/elasticsearch/reference/7.10/query-filter-context.html]]
 # 
-# Visualisations
-select-distinct  
-[https://discuss.elastic.co/t/search-distinct-field/92423](https://discuss.elastic.co/t/search-distinct-field/92423)
