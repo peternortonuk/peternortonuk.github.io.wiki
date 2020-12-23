@@ -2,5 +2,11 @@
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/P%26L%20attribution%20via%20the%20BSM%20model.JPG)  
   
 [https://en.wikipedia.org/wiki/Taylor_series#Definition](https://en.wikipedia.org/wiki/Taylor_series#Definition)  
-[https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables](https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables)
+[https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables](https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables)  
+
+[https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf](https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf)  
+![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Smile-Adjusted%20Delta.JPG)  
+So convention is:  
+* delta ← smile adjusted delta  
+* delta_bs ← unadjusted Black-Scholes delta  
 
