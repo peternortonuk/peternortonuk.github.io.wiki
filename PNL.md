@@ -38,6 +38,10 @@ What happens to volatility as you move price? If price changes then:
 **sticky strike** the implied volatility of an option with a given absolute strike does not change  
 **sticky delta** the implied volatility of an option with a given moneyness (delta) does not change  
   
+So if we want to model a price move from $100 to $120:  
+**sticky strike** would predict that the implied volatility would be unchanged because the smile ie volatility versus strike is unchanged. The value of the option would change only due to the movement in price.  
+**sticky delta** would predict that the implied volatility of a $120 strike option would be the same as a $100 strike option previously (as they are both ATM at the time).
+  
 [https://en.wikipedia.org/wiki/Volatility_smile#Evolution:_Sticky](https://en.wikipedia.org/wiki/Volatility_smile#Evolution:_Sticky)
   
 # Risk
