@@ -2,7 +2,7 @@
   
 There are two methodologies for calculating Pnl Explained, the **sensitivities** method and the **revaluation** method.
   
-[https://en.wikipedia.org/wiki/PnL_Explained](https://en.wikipedia.org/wiki/PnL_Explained)
+[https://en.wikipedia.org/wiki/PnL_Explained](https://en.wikipedia.org/wiki/PnL_Explained)  
 [http://www.pnlexplained.com/index.html](http://www.pnlexplained.com/index.html)
   
   
