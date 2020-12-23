@@ -1,17 +1,25 @@
-# Taylor Series
+# PNL explained
+  
+There are two methodologies for calculating Pnl Explained, the **sensitivities** method and the **revaluation** method.
+  
+[https://en.wikipedia.org/wiki/PnL_Explained](https://en.wikipedia.org/wiki/PnL_Explained)
+[http://www.pnlexplained.com/index.html](http://www.pnlexplained.com/index.html)
+  
+  
+## Taylor Series
   
 [https://en.wikipedia.org/wiki/Taylor_series#Definition](https://en.wikipedia.org/wiki/Taylor_series#Definition)  
   
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Taylor%20series.JPG)  
   
   
-# Taylor Series in several variables
+## Taylor Series in several variables
 [https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables](https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables)  
   
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Taylor%20series%20in%20several%20variables.JPG)
   
   
-# Black-Scholes pnl attribution
+## Black-Scholes pnl attribution
 [http://faculty.baruch.cuny.edu/lwu/9797/Lec7.pdf](http://faculty.baruch.cuny.edu/lwu/9797/Lec7.pdf)  
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/P%26L%20attribution%20via%20the%20BSM%20model.JPG)  
   
