@@ -35,13 +35,9 @@ There are two methodologies for calculating Pnl Explained, the **sensitivities**
   
 ## Volatility assumption
   
-Volatility smile shows volatility marks versus strike. If you want to model the effect of a **price** change then what happens to **volatility**?  
-**sticky strike** the implied volatility of an option with a given absolute strike does not change  
-**sticky delta** the implied volatility of options with the same moneyness (delta); will be the same  
-  
-So if we want to model a price move from $100 to $120:  
-**sticky strike** would predict that the implied volatility would be unchanged because the smile ie volatility versus strike is unchanged. The value of the option would change only due to the movement in price.  
-**sticky delta** would predict that the implied volatility of a $120 strike option after the move, would be the same as a $100 strike option previously (as they are both ATM at the time).
+Volatility smile shows volatility marks versus strike. If you want to model the effect of a **price** change then what happens to **volatility**? Imagine we want to model a price move from $100 to $120:  
+**sticky strike** the implied volatility of an option with a given absolute strike does not change. So the value of the option in this example would change only due to the movement in price.   
+**sticky delta** the implied volatility of options with the same moneyness (delta); will be the same. This viewpoint would predict that the implied volatility of a $120 strike option after the move, would be the same as a $100 strike option previously (as they are both ATM at the time).
   
 [https://en.wikipedia.org/wiki/Volatility_smile#Evolution:_Sticky](https://en.wikipedia.org/wiki/Volatility_smile#Evolution:_Sticky)
   
