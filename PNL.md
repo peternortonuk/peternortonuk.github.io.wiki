@@ -7,6 +7,7 @@
   
 # Taylor Series in several variables
 [https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables](https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables)  
+  
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Taylor%20series%20in%20several%20variables.JPG)
   
   
