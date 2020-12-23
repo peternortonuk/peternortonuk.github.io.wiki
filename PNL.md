@@ -1,11 +1,27 @@
+# Taylor Series
+  
+[https://en.wikipedia.org/wiki/Taylor_series#Definition](https://en.wikipedia.org/wiki/Taylor_series#Definition)  
+  
+![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Taylor%20series.JPG)  
+  
+  
+# Taylor Series in several variables
+[https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables](https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables)  
+![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Taylor%20series%20in%20several%20variables.JPG)
+  
+  
+# Black-Scholes pnl attribution
 [http://faculty.baruch.cuny.edu/lwu/9797/Lec7.pdf](http://faculty.baruch.cuny.edu/lwu/9797/Lec7.pdf)  
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/P%26L%20attribution%20via%20the%20BSM%20model.JPG)  
   
-[https://en.wikipedia.org/wiki/Taylor_series#Definition](https://en.wikipedia.org/wiki/Taylor_series#Definition)  
-[https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables](https://en.wikipedia.org/wiki/Taylor_series#Taylor_series_in_several_variables)  
-
+  
+# Smile-adjusted delta
 [https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf](https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf)  
+   
+
+  
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Smile-Adjusted%20Delta.JPG)  
+
 The key statement is:  
   
 > Therefore, the delta must control not only for the direct impact of the underlying price change on the option price, but also for the indirect impact of the volatility change which is correlated with the underlying price change.  
