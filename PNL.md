@@ -35,7 +35,7 @@ There are two methodologies for calculating Pnl Explained, the **sensitivities**
   
 ## Volatility assumption
   
-What happens to volatility as you move price? If price changes then:  
+Volatility smile shows volatility marks versus strike. If you want to model the effect of a **price** change then what happens to **volatility**?  
 **sticky strike** the implied volatility of an option with a given absolute strike does not change  
 **sticky delta** the implied volatility of options with the same moneyness (delta); will be the same  
   
