@@ -10,6 +10,8 @@ There are two methodologies for calculating Pnl Explained, the **sensitivities**
   
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/PnL%20Explained.JPG)  
   
+# Sensitivities
+  
 ## Taylor Series
   
 [https://en.wikipedia.org/wiki/Taylor_series#Definition](https://en.wikipedia.org/wiki/Taylor_series#Definition)  
@@ -27,6 +29,18 @@ There are two methodologies for calculating Pnl Explained, the **sensitivities**
 [http://faculty.baruch.cuny.edu/lwu/9797/Lec7.pdf](http://faculty.baruch.cuny.edu/lwu/9797/Lec7.pdf)  
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/P%26L%20attribution%20via%20the%20BSM%20model.JPG)  
   
+  
+# Revaluation
+  
+## Volatility assumption
+  
+What happens to volatility as you move price? If price changes then:  
+**sticky strike** the implied volatility of an option with a given absolute strike does not change  
+**sticky delta** the implied volatility of an option with a given moneyness (delta) does not change  
+  
+[https://en.wikipedia.org/wiki/Volatility_smile#Evolution:_Sticky](https://en.wikipedia.org/wiki/Volatility_smile#Evolution:_Sticky)
+  
+# Risk
   
 # Smile-adjusted delta
 [https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf](https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf)  
