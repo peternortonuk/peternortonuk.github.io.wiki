@@ -3,7 +3,7 @@
 There are two methodologies for calculating Pnl Explained, the **sensitivities** method and the **revaluation** method.  
   
 **sensitivities** is good because it's scaled to a unit change in the risk factor. But is bad because there will be some unexplained (see figure below) and theta pnl is always one business day so the numerical rather than analytic (instantaneous) value would be more useful.  
-**revaluation** is good because there is no unexplained and theta pnl is accurate. But is bad because yesterdays results are not scaled for unit changes in the risk factor. Note there is also an implicit assumption in behaviour of volatility smile between scenarios (sticky smile or delta).  
+**revaluation** is good because there is no unexplained and theta pnl is accurate. But is bad because yesterdays results are not scaled for unit changes in the risk factor. Note there is also an implicit assumption in behaviour of volatility smile between scenarios (sticky smile or delta). And theta pnl will also include the change in volatility resulting from the mapping the (constant) surface from marks in delta space to strike space. This is good!
   
 [https://en.wikipedia.org/wiki/PnL_Explained](https://en.wikipedia.org/wiki/PnL_Explained)  
 [http://www.pnlexplained.com/index.html](http://www.pnlexplained.com/index.html)
