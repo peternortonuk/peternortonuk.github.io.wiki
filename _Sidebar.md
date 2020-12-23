@@ -9,3 +9,5 @@
 <h1>General tech stuff</h1>
 <li><a href="https://github.com/peternortonuk/peternortonuk.github.io/wiki/Elasticsearch">Elasticsearch</a></li>
 <li><a href="https://github.com/peternortonuk/peternortonuk.github.io/wiki/Kibana">Kibana</a></li>
+<h1>Quant</h1>
+<li><a href="https://github.com/peternortonuk/peternortonuk.github.io/wiki/PNL">PNL attribution</a></li>
