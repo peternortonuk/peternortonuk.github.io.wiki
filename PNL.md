@@ -56,4 +56,7 @@ The key statement is:
 So convention is:  
 * delta ← smile adjusted delta  
 * delta_bs ← unadjusted Black-Scholes delta  
-
+  
+# Resources
+[http://www.columbia.edu/~mh2078/ContinuousFE/BlackScholesCtsTime.pdf](http://www.columbia.edu/~mh2078/ContinuousFE/BlackScholesCtsTime.pdf)  
+[http://www.columbia.edu/~mh2078/QRM/BasicConceptsTechniques.pdf](http://www.columbia.edu/~mh2078/QRM/BasicConceptsTechniques.pdf)  
