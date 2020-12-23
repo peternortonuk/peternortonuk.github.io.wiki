@@ -61,6 +61,25 @@ So convention is:
 * delta ← smile adjusted delta  
 * delta_bs ← unadjusted Black-Scholes delta  
   
-# Resources
+# Other
+  
+## Markov & Martingale processes
+  
+### Markov process
+  
+The information required to calculate the price tomorrow is available in the price today.  
+  
+![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Markov%20Property.JPG)
+  
+### Martingale process
+  
+A special case of the Markov process where the functions *f*=*g*
+  
+The expectation of tomorrows price is equal to the price today.
+  
+[http://www.deltaquants.com/markov-and-martingale-processes](http://www.deltaquants.com/markov-and-martingale-processes)
+  
+  
+## Resources
 [http://www.columbia.edu/~mh2078/ContinuousFE/BlackScholesCtsTime.pdf](http://www.columbia.edu/~mh2078/ContinuousFE/BlackScholesCtsTime.pdf)  
 [http://www.columbia.edu/~mh2078/QRM/BasicConceptsTechniques.pdf](http://www.columbia.edu/~mh2078/QRM/BasicConceptsTechniques.pdf)  
