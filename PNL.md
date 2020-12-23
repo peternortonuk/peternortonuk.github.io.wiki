@@ -5,6 +5,7 @@ There are two methodologies for calculating Pnl Explained, the **sensitivities**
 [https://en.wikipedia.org/wiki/PnL_Explained](https://en.wikipedia.org/wiki/PnL_Explained)  
 [http://www.pnlexplained.com/index.html](http://www.pnlexplained.com/index.html)
   
+![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/PnL%20Explained.JPG)  
   
 ## Taylor Series
   
