@@ -6,6 +6,10 @@
 
 [https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf](https://www.researchgate.net/profile/Sami_Vaehaemaa/publication/226498536_Delta_hedging_with_the_smile/links/00b4951908eb4c1c3e000000/Delta-hedging-with-the-smile.pdf)  
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/Smile-Adjusted%20Delta.JPG)  
+The key statement is:  
+  
+> Therefore, the delta must control not only for the direct impact of the underlying price change on the option price, but also for the indirect impact of the volatility change which is correlated with the underlying price change.  
+  
 So convention is:  
 * delta ← smile adjusted delta  
 * delta_bs ← unadjusted Black-Scholes delta  
