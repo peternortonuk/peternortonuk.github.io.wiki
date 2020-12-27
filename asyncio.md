@@ -1,10 +1,7 @@
 The clue is in the name. This library is perfect for **io bound** processes eg where the application has to wait for web requests, file system operations or database reads.  
   
-### Generators
-Generators yield values, pause and retain state  
-  
 ### Coroutines
-Are like generators, but in reverse. They are a member of the `awaitable` type and they consume data eg.  
+Generators yield values, pause and retain state. Coroutines are like generators, but in reverse. They are a member of the `awaitable` type and they consume data eg.  
 ```
 async def foo():
    await asyncio.bar  
