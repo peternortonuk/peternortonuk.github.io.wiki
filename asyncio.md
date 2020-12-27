@@ -11,7 +11,7 @@ async def foo():
    return eggs
 ```  
 so the `await` means that the code has to pause and wait for this line to complete, this is likely to be the IO bound step
-... but the `async` before the function definition says that other processes can continue while this function works in parallel and `foo` is now a <coroutine> object.  
+... but the `async` before the function definition says that other processes can continue while this function works in parallel and `foo` is now a **coroutine object**.  
   
 but now every function that calls this one must also `await`  
   
