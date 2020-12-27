@@ -15,6 +15,11 @@ but now every function that calls this one must also `await`
 until we reach the **event loop** which looks like this  
 `asyncio.run(main())`  
   
+### Running asynchronously
+  
+`await async.gather(task1(), task2(), task3())`  
+If these tasks are sleep tasks as per the RealPython example, they run on a single thread in Python but when they are handed to the operating system they are delivered in parallel. The natural extension is that outside of Python, in the real world, these tasks could be separate requests to a file system and a database and a website.  
+  
 ## RealPython
   
 [https://realpython.com/courses/python-3-concurrency-asyncio-module/](https://realpython.com/courses/python-3-concurrency-asyncio-module/)  
