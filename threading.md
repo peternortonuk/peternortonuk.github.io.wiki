@@ -11,11 +11,13 @@ There is a Global Interpreter Lock (GIL)
 ***
   
 [https://docs.python.org/3/library/threading.html](https://docs.python.org/3/library/threading.html)  
-[https://realpython.com/intro-to-python-threading/](https://realpython.com/intro-to-python-threading/)
+[https://realpython.com/intro-to-python-threading/](https://realpython.com/intro-to-python-threading/)  
+[https://realpython.com/lessons/threading-python-overview/](https://realpython.com/lessons/threading-python-overview/)  
 ***
   
 ## Example  
   
+a single thread  
 ```
 x = threading.Thread(target=thread_function, args=(1,))
 x.start()
@@ -24,6 +26,7 @@ Here you’re telling the Thread to run thread_function() and to pass it 1 as an
   
 ## Example
   
+multiple threads  
 ```
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
    executor.map(thread_function, range(3))
