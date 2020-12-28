@@ -14,4 +14,21 @@ There is a Global Interpreter Lock (GIL)
 [https://realpython.com/intro-to-python-threading/](https://realpython.com/intro-to-python-threading/)
 ***
   
+## Example  
+  
+```
+x = threading.Thread(target=thread_function, args=(1,))
+x.start()
+```
+Here you’re telling the Thread to run thread_function() and to pass it 1 as an argument.
+  
+## Example
+  
+```
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+   executor.map(thread_function, range(3))
+```
+The end of the with block causes the ThreadPoolExecutor to do a `.join()` on each of the threads in the pool. It is strongly recommended that you use `ThreadPoolExecutor` as a context manager when you can so that you never forget to `.join()` the threads.
+***
+    
 ![](https://github.com/peternortonuk/peternortonuk.github.io/blob/main/images/N-WORKERS%20PATTERN.PNG)
