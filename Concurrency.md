@@ -1,6 +1,6 @@
 Concurrency, or parallelism, is doing multiple computation tasks at a time  
 * Computing workloads are often I/O bound  
-* Modern computers have multiple processors  
+* Computers have multiple processors  
 ***
   
 Python provides three standard libraries for concurrency:  
