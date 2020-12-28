@@ -11,7 +11,7 @@ Python provides three standard libraries for concurrency:
   
 Definitions:  
 * Deadlocks: two or more components waiting on each other eg  thread 1 starts downloading but gets interrupted then thread 2 tries to start downloading but the session object wasn’t done 
-* Race condition: blahh
+* Race condition: two threads have interleaving access to a single shared object, overwriting each other’s results
 ***
     
 Concurrent programs can often be categorized into three parts:
